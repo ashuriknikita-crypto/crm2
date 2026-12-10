@@ -1,0 +1,79 @@
+{% extends "base.html" %}
+
+{% block title %}Добро пожаловать{% endblock %}
+
+{% block content %}
+{% if g.user %}
+<section class="dashboard">
+    <div class="dashboard-bar">
+        <h2>Добро пожаловать, {{ g.user.username }} ({{ g.user.role }})</h2>
+        <button class="btn btn-ai" id="ai-advice-btn">Совет от ИИ</button>
+    </div>
+
+    {% if g.user.role in ['admin','manager'] %}
+    <div class="create-panel">
+        <h3>Создать задачу</h3>
+        <form id="create-task-form" class="auth-form">
+            <label>Название <input name="title" required placeholder="Что нужно сделать"></label>
+            <label>Описание <textarea name="description" rows="2" placeholder="Подробности"></textarea></label>
+            <div class="create-row">
+                <label>Исполнитель <select name="assignee_id" id="create-assignee"></select></label>
+                <label>Проект <select name="project_id" id="create-project" required></select></label>
+                <button type="submit">Создать</button>
+            </div>
+        </form>
+        <div id="create-error" class="error"></div>
+    </div>
+
+    <div class="projects-panel">
+        <h3>Проекты</h3>
+        <form id="create-project-form" class="auth-form">
+            <label>Название проекта <input name="title" required placeholder="Проект"></label>
+            <label>Описание <input name="description" placeholder="Описание"></label>
+            <label>Назначенный worker <select name="worker_id" id="assign-project-worker"></select></label>
+            <button type="submit">Создать проект</button>
+        </form>
+        <div id="project-message" class="hint"></div>
+        <table class="admin-table projects-table">
+            <thead><tr><th>ID</th><th>Название</th><th>Менеджер</th><th>Назначенный worker</th><th>Действия</th></tr></thead>
+            <tbody id="projects-body"></tbody>
+        </table>
+    </div>
+    {% else %}
+    <div class="projects-panel">
+        <h3>Мои проекты</h3>
+        <table class="admin-table projects-table">
+            <thead><tr><th>ID</th><th>Название</th><th>Менеджер</th><th>Назначенный worker</th></tr></thead>
+            <tbody id="projects-body"></tbody>
+        </table>
+        <div id="project-message" class="hint"></div>
+    </div>
+    {% endif %}
+
+    <div class="kanban" id="kanban">
+        <div class="kanban-column" data-status="todo">
+            <h3 class="kanban-title">Todo <span class="kanban-count" id="count-todo">0</span></h3>
+            <div class="kanban-list" id="col-todo"></div>
+        </div>
+        <div class="kanban-column" data-status="in_progress">
+            <h3 class="kanban-title">In Progress <span class="kanban-count" id="count-in_progress">0</span></h3>
+            <div class="kanban-list" id="col-in_progress"></div>
+        </div>
+        <div class="kanban-column" data-status="done">
+            <h3 class="kanban-title">Done <span class="kanban-count" id="count-done">0</span></h3>
+            <div class="kanban-list" id="col-done"></div>
+        </div>
+    </div>
+    <div id="board-message" class="hint"></div>
+</section>
+{% else %}
+<section class="welcome">
+    <h2>CRM-система</h2>
+    <p class="hint">Войдите или зарегистрируйтесь, чтобы увидеть свои задачи.</p>
+    <div class="auth-links">
+        <a href="/login" class="btn">Войти</a>
+        <a href="/register" class="btn">Регистрация</a>
+    </div>
+</section>
+{% endif %}
+{% endblock %}

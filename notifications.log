@@ -1,0 +1,42 @@
+2026-12-10T17:06:15.335898 | [status_changed] task_id=1 title='Fix' status=todo assignee=2
+2026-12-10T17:06:26.749446 | [status_changed] task_id=1 title='Fix' status=in_progress assignee=2
+2026-12-10T17:06:43.007584 | [status_changed] task_id=1 title='Настроить окружение' status=done assignee=3
+2026-12-10T17:12:21.963119 | [status_changed] task_id=2 title='Спроектировать БД' status=in_progress assignee=3
+2026-12-10T17:12:22.557807 | [created] task_id=4 title='New task' status=todo assignee=None
+2026-12-10T17:16:17.047533 | [status_changed] task_id=1 title='Fix' status=in_progress assignee=2
+2026-12-10T17:35:44.914863 | [status_changed] task_id=2 title='Спроектировать БД' status=done assignee=3
+2026-12-10T17:35:45.860123 | [status_changed] task_id=2 title='Спроектировать БД' status=in_progress assignee=3
+2026-12-10T17:35:56.499824 | [status_changed] task_id=2 title='Спроектировать БД' status=done assignee=3
+2026-12-10T17:38:51.366135 | [status_changed] task_id=1 title='Fix' status=in_progress assignee=2
+2026-12-10T17:39:32.577844 | [status_changed] task_id=3 title='Аутентификация и RBAC' status=in_progress assignee=3
+2026-12-10T17:39:33.422520 | [status_changed] task_id=4 title='New task' status=in_progress assignee=None
+2026-12-10T17:39:34.735974 | [status_changed] task_id=3 title='Аутентификация и RBAC' status=todo assignee=3
+2026-12-10T17:39:35.810654 | [status_changed] task_id=4 title='New task' status=todo assignee=None
+2026-12-10T17:39:37.042740 | [status_changed] task_id=2 title='Спроектировать БД' status=in_progress assignee=3
+2026-12-10T17:55:49.528086 | [status_changed] task_id=1 title='Fix' status=in_progress assignee=2
+2026-12-10T17:56:25.941364 | [status_changed] task_id=1 title='Fix' status=in_progress assignee=2
+2026-12-10T18:15:37.382029 | [created] task_id=5 title='Х**с*с' status=todo assignee=7
+2026-12-10T18:15:59.511713 | [status_changed] task_id=5 title='Х**с*с' status=in_progress assignee=7
+2026-12-10T18:16:00.315508 | [status_changed] task_id=5 title='Х**с*с' status=done assignee=7
+2026-12-10T18:16:01.203520 | [status_changed] task_id=5 title='Х**с*с' status=todo assignee=7
+2026-12-10T18:17:21.560686 | [status_changed] task_id=5 title='Х**с*с' status=in_progress assignee=7
+2026-12-10T18:17:22.156317 | [status_changed] task_id=5 title='Х**с*с' status=done assignee=7
+2026-12-10T18:17:22.852007 | [status_changed] task_id=5 title='Х**с*с' status=todo assignee=7
+2026-12-10T18:17:47.069744 | [status_changed] task_id=5 title='Х**с*с' status=in_progress assignee=7
+2026-12-10T18:17:48.793175 | [status_changed] task_id=5 title='Х**с*с' status=done assignee=7
+2026-12-10T18:17:50.952559 | [status_changed] task_id=5 title='Х**с*с' status=in_progress assignee=7
+2026-12-10T18:17:50.967265 | [status_changed] task_id=5 title='Х**с*с' status=in_progress assignee=7
+2026-12-10T18:17:52.688089 | [status_changed] task_id=5 title='Х**с*с' status=todo assignee=7
+2026-12-10T18:21:06.388686 | [status_changed] task_id=1 title='Fix' status=in_progress assignee=2
+2026-12-10T18:22:10.911581 | [created] task_id=6 title='T3' status=todo assignee=3
+2026-12-10T18:22:54.319328 | [status_changed] task_id=1 title='Fix' status=in_progress assignee=2
+2026-12-10T18:22:54.681563 | [created] task_id=6 title='Новая' status=todo assignee=3
+2026-12-10T18:23:29.407612 | [status_changed] task_id=1 title='Fix' status=in_progress assignee=2
+2026-12-10T18:23:29.721814 | [created] task_id=7 title='Новая' status=todo assignee=3
+2026-12-10T18:25:21.723734 | [status_changed] task_id=1 title='Fix' status=in_progress assignee=2
+2026-12-10T18:25:22.048049 | [created] task_id=8 title='Новая' status=todo assignee=3
+2026-12-10T18:26:53.547698 | [status_changed] task_id=1 title='Fix' status=in_progress assignee=2
+2026-12-10T18:26:54.147563 | [created] task_id=4 title='Новая' status=todo assignee=3
+2026-12-10T18:27:16.272467 | [created] task_id=9 title='T1' status=todo assignee=3
+2026-12-10T18:31:40.658109 | [status_changed] task_id=1 title='Fix' status=in_progress assignee=2
+2026-12-10T18:31:41.268018 | [created] task_id=4 title='Новая' status=todo assignee=3

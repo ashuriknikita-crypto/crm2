@@ -1,0 +1,51 @@
+{% extends "base.html" %}
+
+{% block title %}Панель администратора{% endblock %}
+
+{% block content %}
+{% if g.user and g.user.role == 'admin' %}
+<section class="admin">
+    <h2>Панель администратора</h2>
+    <p class="hint">Управление сотрудниками: создание, удаление, назначение ролей.</p>
+
+    <div class="admin-form">
+        <h3>Создать пользователя</h3>
+        <form id="admin-create-form" class="auth-form">
+            <label>Имя пользователя <input name="username" required></label>
+            <label>Email <input name="email" type="email" required></label>
+            <label>Пароль <input name="password" type="password" required></label>
+            <label>Роль
+                <select name="role">
+                    <option value="worker">Исполнитель</option>
+                    <option value="manager">Менеджер</option>
+                    <option value="admin">Администратор</option>
+                </select>
+            </label>
+            <button type="submit">Создать</button>
+        </form>
+        <div id="admin-create-error" class="error"></div>
+    </div>
+
+    <h3>Пользователи</h3>
+    <table class="admin-table">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Имя</th>
+                <th>Email</th>
+                <th>Роль</th>
+                <th>Действия</th>
+            </tr>
+        </thead>
+        <tbody id="admin-users-body"></tbody>
+    </table>
+    <div id="admin-error" class="error"></div>
+</section>
+{% else %}
+<section class="auth">
+    <h2>Доступ запрещён</h2>
+    <p class="hint">Эта страница доступна только администратору.</p>
+    <a href="/" class="btn">На главную</a>
+</section>
+{% endif %}
+{% endblock %}

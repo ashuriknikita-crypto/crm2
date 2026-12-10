@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+
+{% block title %}Вход{% endblock %}
+
+{% block content %}
+<section class="auth">
+    <h2>Вход</h2>
+    <form id="login-form" class="auth-form">
+        <label>Имя пользователя <input name="username" required></label>
+        <label>Пароль <input name="password" type="password" required></label>
+        <button type="submit">Войти</button>
+    </form>
+    <p class="hint">Нет аккаунта? <a href="/register">Зарегистрироваться</a></p>
+    <div id="auth-error" class="error"></div>
+</section>
+{% endblock %}

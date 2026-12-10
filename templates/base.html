@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}CRM-система{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <header class="site-header">
+        <h1>CRM-система управления задачами</h1>
+        <div class="header-actions">
+            {% if g.user %}
+            {% if g.user.role == 'admin' %}
+            <a class="btn" href="/admin">Панель администратора</a>
+            {% endif %}
+            <button class="btn" id="logout-btn">Выйти ({{ g.user.username }})</button>
+            {% else %}
+            <a class="btn" href="/login">Войти</a>
+            <a class="btn" href="/register">Регистрация</a>
+            {% endif %}
+        </div>
+    </header>
+    <main class="site-main">
+        {% block content %}{% endblock %}
+    </main>
+    <footer class="site-footer">
+        <p>Сделано: Вяткиным Артёмом и Ашуриком Никитой</p>
+    </footer>
+    <div id="ai-modal" class="modal" role="dialog" aria-modal="true" hidden>
+        <div class="modal-backdrop"></div>
+        <div class="modal-content">
+            <button class="modal-close" id="ai-modal-close" aria-label="Закрыть">&#10005;</button>
+            <h2>Совет от ИИ</h2>
+            <div id="ai-modal-body" class="modal-body"></div>
+        </div>
+    </div>
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

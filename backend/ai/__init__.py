@@ -1,0 +1,1 @@
+from backend.ai.assistant import get_advice_for_tasks  # noqa: F401
